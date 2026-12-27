@@ -1,0 +1,30 @@
+# Настройки наград за убийство игроков
+# Итоговая награда = (% от баланса) + (минуты жизни * бонус) + (серия убийств * бонус)
+# Если какой-то пункт не нужен — просто поставьте 0
+rewards:
+  balance-percent: 10.0
+  steal-from-victim: true
+  per-minute-alive: 5.0
+  max-alive-bonus: 1000.0
+  per-killstreak: 250.0
+  same-player-cooldown-seconds: 600
+
+# Настройки торга у Картографа 5-го уровня (Мастер)
+cartographer:
+  emerald-cost: 32
+
+# Настройки Компаса Охотника
+compass:
+  inaccuracy-blocks: 150
+  cooldown-seconds: 15
+
+# Настройки объявлений о самом богатом игроке
+broadcast:
+  interval-minutes: 15
+  min-players: 2
+
+orders:
+  min: 100
+  max: 1000000
+  # Добавляется к сумме заказа
+  fee-percent: 10
