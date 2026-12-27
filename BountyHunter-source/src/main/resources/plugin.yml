@@ -1,0 +1,13 @@
+name: BountyHunter
+version: 1.2
+main: com.example.bounty.BountyHunterPlugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  bounty:
+    description: Информация о самом богатом игроке и выдача компаса
+    usage: /bounty <top|compass|list|set>
+permissions:
+  bounty.admin:
+    description: Доступ к выдаче компаса охотника
+    default: op
